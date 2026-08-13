@@ -1,0 +1,13 @@
+{
+  "itemGroup.taketree": "Example Mod Tab",
+  "block.taketree.example_block": "Example Block",
+  "item.taketree.example_item": "Example Item",
+
+  "taketree.configuration.title": "TakeTree Configs",
+  "taketree.configuration.section.taketree.common.toml": "TakeTree Configs",
+  "taketree.configuration.section.taketree.common.toml.title": "TakeTree Configs",
+  "taketree.configuration.items": "Item List",
+  "taketree.configuration.logDirtBlock": "Log Dirt Block",
+  "taketree.configuration.magicNumberIntroduction": "Magic Number Text",
+  "taketree.configuration.magicNumber": "Magic Number"
+}
