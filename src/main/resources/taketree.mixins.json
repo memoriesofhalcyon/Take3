@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "com.example.examplemod.mixin",
+  "package": "net.treceo.taketree.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [],
   "injectors": {

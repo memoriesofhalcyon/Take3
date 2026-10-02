@@ -9,5 +9,10 @@
   "taketree.configuration.items": "Item List",
   "taketree.configuration.logDirtBlock": "Log Dirt Block",
   "taketree.configuration.magicNumberIntroduction": "Magic Number Text",
-  "taketree.configuration.magicNumber": "Magic Number"
+  "taketree.configuration.magicNumber": "Magic Number",
+
+
+  "item.taketree.testitemtwoya": "teh first test item!",
+  "item.taketree.testitemoneya":"i dont know even yea",
+  "creativetab.taketree.my_mod_stuff": "My Mod Stuff!"
 }
